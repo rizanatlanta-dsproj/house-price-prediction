@@ -46,7 +46,7 @@ link: https://drive.google.com/file/d/1tflbfjeBNUGa1FWByBEAXlgF7T9Nv4ub/view?usp
 ## References 
 This project was created primarily as a learning exercise, and the following resources were used for conceptual understanding rather than **direct code replication**:
 - Geron, A. *Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow* : for practical guidance on machine learning workflows and feature engineering.
-- Scikit-learn Documentation :
+- Scikit-learn Documentation : for similarity metrics, vectorization techniques, and model utilities used in this project.
 - kaggle tutorials and community notebooks :
 - Harvard CS50 :
 
