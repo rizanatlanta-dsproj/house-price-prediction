@@ -48,7 +48,7 @@ This project was created primarily as a learning exercise, and the following res
 - Geron, A. *Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow* : for practical guidance on machine learning workflows and feature engineering.
 - Scikit-learn Documentation : for similarity metrics, vectorization techniques, and model utilities used in this project.
 - kaggle tutorials and community notebooks : for dataset exploration practices and baseline recommender approaches.
--Harvard CS50 -- for strengthening overall programming logic and problem solving skills applied in this project.
+- Harvard CS50 : for strengthening overall programming logic and problem solving skills applied in this project.
 
 ## Notes
 This project was built independently to strengthen practical understanding of machine learning workflows are deployment, and it forms part of my academic portfolio.
